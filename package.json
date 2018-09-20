@@ -7,9 +7,9 @@
   "description": "fast food booking app",
   "main": "index.js",
   "scripts": {
-    "start:dev": "set NODE_ENV=DEVELOPMENT&& nodemon ./server/index.js --exec babel-node --require dotenv/config",
-    "start": "set NODE_ENV=PRODUCTION&& npm run build && node ./dist/index.js",
-    "build": "babel server -d dist --require dotenv/config",
+    "start:dev": "node init && set NODE_ENV=DEVELOPMENT&& nodemon ./server/index.js --exec babel-node --require dotenv/config",
+    "start": "node init && set NODE_ENV=PRODUCTION&& npm run build && node ./dist/index.js",
+    "build": "node init && babel server -d dist --require dotenv/config",
     "test": "set NODE_ENV=TEST&& mocha server/test/test.js --compilers js:babel-core/register --exit"
   },
   "repository": {
